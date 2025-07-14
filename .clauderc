@@ -1,0 +1,71 @@
+{
+  "hooks": {
+    "pre_tool_use": [
+      {
+        "name": "development_context",
+        "command": "echo '🧬 GenomeMed Development Context Active' && echo 'Project: Precision Medicine Website' && echo 'Current directory:' && pwd",
+        "enabled": true
+      }
+    ],
+    "post_tool_use": [
+      {
+        "name": "auto_quality_check",
+        "command": "if [ -f './scripts/quality-check.sh' ] && [ \"$CLAUDE_TOOL_NAME\" = \"Edit\" ] || [ \"$CLAUDE_TOOL_NAME\" = \"MultiEdit\" ]; then echo '🔍 Running automatic quality check...' && ./scripts/quality-check.sh --quick || echo '⚠️ Quality check found issues. Run ./scripts/quality-check.sh for details'; fi",
+        "enabled": false
+      },
+      {
+        "name": "restart_dev_server",
+        "command": "if [ \"$CLAUDE_TOOL_NAME\" = \"Edit\" ] && [[ \"$CLAUDE_TOOL_FILE\" == *\"App.js\"* ]] || [[ \"$CLAUDE_TOOL_FILE\" == *\"App.css\"* ]]; then echo '🔄 Core files modified. Consider restarting with ./scripts/quick-restart.sh'; fi",
+        "enabled": true
+      }
+    ],
+    "pre_commit": [
+      {
+        "name": "pre_commit_quality",
+        "command": "./scripts/quality-check.sh",
+        "enabled": true
+      }
+    ]
+  },
+  "agents": {
+    "content_specialist": {
+      "role": "Medical content accuracy and bioinformatics terminology",
+      "tools": ["Read", "Edit", "Grep", "WebFetch"],
+      "context": "Focus on medical accuracy, genomics terminology, and precision medicine content"
+    },
+    "ui_specialist": {
+      "role": "User interface design and responsive styling",
+      "tools": ["Read", "Edit", "Bash"],
+      "context": "Focus on CSS, responsive design, accessibility, and user experience"
+    },
+    "qa_specialist": {
+      "role": "Code quality and testing",
+      "tools": ["Bash", "Read", "Grep"],
+      "context": "Focus on code quality, testing, performance, and security"
+    }
+  },
+  "workflows": {
+    "feature_development": [
+      "Run ./scripts/dev-setup.sh to ensure environment ready",
+      "Create feature branch",
+      "Implement changes with appropriate specialist agents",
+      "Run ./scripts/quality-check.sh",
+      "Test manually with npm start",
+      "Commit changes (hooks will run automatically)"
+    ],
+    "content_update": [
+      "Use content_specialist agent to research and update medical content",
+      "Review accuracy with medical domain expert",
+      "Update styling if needed with ui_specialist agent",
+      "Run quality checks",
+      "Deploy if ready"
+    ],
+    "deployment": [
+      "Run ./scripts/quality-check.sh",
+      "Run ./scripts/deploy-prep.sh",
+      "Review DEPLOYMENT_CHECKLIST.md",
+      "Test production build locally",
+      "Deploy to hosting provider"
+    ]
+  }
+}

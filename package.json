@@ -16,7 +16,25 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "dev": "npm start",
+    "dev:setup": "./scripts/dev-setup.sh",
+    "dev:restart": "./scripts/quick-restart.sh",
+    "dev:clean": "./scripts/quick-restart.sh --fresh",
+    "quality": "./scripts/quality-check.sh",
+    "quality:quick": "./scripts/quality-check.sh --quick",
+    "deploy:prep": "./scripts/deploy-prep.sh",
+    "deploy:test": "npm run build && npx serve -s build",
+    "hooks:setup": "./scripts/setup-git-hooks.sh",
+    "analyze": "npm run build && npx source-map-explorer 'build/static/js/*.js'",
+    "serve": "npx serve -s build",
+    "validate": "npm run build && npm run quality",
+    "claude:setup": "echo '🧬 GenomeMed Claude Setup Complete' && echo 'Available commands:' && npm run --silent",
+    "prestart": "echo '🧬 Starting GenomeMed Development Server...'",
+    "prebuild": "echo '🧬 Building GenomeMed for Production...'",
+    "postbuild": "echo '🧬 GenomeMed Build Complete! Ready for deployment.'",
+    "pretest": "echo '🧬 Running GenomeMed Tests...'",
+    "postinstall": "echo '🧬 GenomeMed Dependencies Installed Successfully!'"
   },
   "eslintConfig": {
     "extends": [
