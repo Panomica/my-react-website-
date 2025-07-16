@@ -1,0 +1,192 @@
+# PROJECT_NAME - Development Context
+
+## Project Overview
+[Describe your project here - replace this with your actual project description]
+
+This project uses the Claude Code Enhancement Framework for intelligent automation, providing cutting-edge AI-powered development assistance.
+
+## Project Structure
+```
+PROJECT_NAME/
+├── src/                    # Source code
+├── scripts/               # Automation scripts
+├── configs/               # Configuration files
+├── logs/                  # Analysis and monitoring logs
+├── package.json          # Dependencies and scripts
+├── CLAUDE.md             # This file
+└── README.md             # Project documentation
+```
+
+## Development Commands
+
+### Core Commands
+- **Start development**: `npm start` (or equivalent for your stack)
+- **Build production**: `npm run build`
+- **Run tests**: `npm test`
+- **Run linting**: `npm run lint` (if configured)
+
+### Claude Code Enhancement Commands
+- **Security Scan**: `npm run security:scan`
+- **AI Analysis**: `npm run ai:analyze`
+- **Quality Gates**: `npm run quality:gates`
+- **Real-time Monitoring**: `npm run monitor:start`
+- **Predictive Automation**: `npm run predict:full`
+- **Team Spawning**: `npm run team:spawn`
+- **Full Automation**: `npm run automation:full`
+
+### Quality Gates Framework
+- **Run full quality gates**: `npm run quality:gates`
+- **Run essential quality gates**: `npm run quality:gates:essential`
+- **Check quality status**: `npm run quality:gates:status`
+- **View quality report**: `npm run quality:gates:report`
+
+## Architecture Notes
+
+### Component Structure
+[Describe your project's architecture and key components]
+
+### Technology Stack
+[List your key technologies and frameworks]
+
+### Development Approach
+[Describe your development methodology and practices]
+
+## Development Workflow
+
+### Adding New Features
+1. **Setup**: Run `npm run claude:setup` to ensure framework is ready
+2. **Development**: Make changes to source code
+3. **Quality Check**: Run `npm run quality:gates:essential` for quick validation
+4. **Security**: Run `npm run security:scan` for security analysis
+5. **AI Review**: Run `npm run ai:analyze` for intelligent code review
+6. **Full Validation**: Run `npm run automation:full` for comprehensive check
+7. **Commit**: Commit changes with confidence
+
+### Code Quality Standards
+- **Clean Code**: Follow established coding standards and best practices
+- **Documentation**: Maintain comprehensive documentation
+- **Testing**: Ensure adequate test coverage (80% minimum)
+- **Security**: No critical or high vulnerabilities allowed
+- **Performance**: Optimize for speed and efficiency
+
+### Multi-Agent Collaboration
+- **Team Spawning**: Use `npm run team:spawn` for complex features
+- **Specialized Agents**: Leverage domain-specific AI expertise
+- **Collaborative Development**: Coordinate work across multiple agents
+- **Quality Assurance**: Automated peer review and validation
+
+## Framework Features
+
+### 🧠 AI-Powered Intelligence
+- **Intelligent Code Analysis** - Context-aware code review and optimization
+- **Predictive Bug Detection** - ML-based issue prediction and prevention
+- **Domain-Specific Expertise** - Specialized knowledge for your industry
+- **Automated Optimization** - Performance and quality improvements
+
+### 🛡️ Enterprise-Grade Security
+- **Advanced Security Scanner** - Real-time vulnerability detection
+- **Dependency Monitoring** - Continuous security updates and alerts
+- **Compliance Checking** - Industry-specific regulatory compliance
+- **Secret Detection** - Advanced pattern recognition for sensitive data
+
+### 📊 Quality Gates Framework
+- **Test Coverage Enforcement** - Configurable coverage thresholds
+- **Security Gate Controls** - Zero-tolerance for critical vulnerabilities
+- **Build Quality Assurance** - Automated build validation and optimization
+- **Documentation Requirements** - Ensure comprehensive project documentation
+
+### 📈 Real-Time Monitoring
+- **Development Metrics** - Live performance tracking and analytics
+- **Resource Monitoring** - System health and usage insights
+- **Alert System** - Proactive issue detection and notification
+- **Performance Analytics** - Continuous optimization recommendations
+
+### 🔮 Predictive Automation
+- **Build Time Prediction** - ML-based duration forecasting
+- **Test Failure Prediction** - Risk assessment and prevention
+- **Deployment Success Prediction** - Quality-based deployment readiness
+- **Workflow Optimization** - Intelligent automation improvements
+
+## Common Tasks
+
+### Content/Feature Updates
+[Describe common development tasks for your project]
+
+### Performance Optimization
+[Describe performance optimization approaches]
+
+### Security Enhancements
+[Describe security best practices for your project]
+
+## Troubleshooting
+
+### Common Issues
+[List common issues and solutions for your project]
+
+### Framework Issues
+- **Scripts not executable**: Run `chmod +x scripts/*.sh`
+- **Dependencies missing**: Install jq, curl, awk
+- **Logs not generated**: Check directory permissions
+- **Quality gates failing**: Review logs in `logs/quality-gates/`
+
+## Automation Features
+
+### Quality Gates Framework
+- **Test Coverage**: Minimum 80% coverage requirement
+- **Security Scanning**: No critical/high vulnerabilities allowed
+- **Build Quality**: Successful build with optimization checks
+- **Code Quality**: Linting and best practice enforcement
+- **Documentation**: Required documentation validation
+
+### Predictive Intelligence
+- **Build Time Prediction**: Historical analysis for time estimation
+- **Test Failure Prediction**: ML-based risk assessment
+- **Deployment Success Prediction**: Quality-based readiness scoring
+- **Resource Optimization**: Intelligent resource allocation
+
+### Multi-Agent Orchestration
+- **Specialized Agents**: Architecture, Frontend, Backend, DevOps, Testing, Security
+- **Dynamic Team Creation**: Automated team spawning for specific tasks
+- **Collaborative Workflows**: Coordinated development across agents
+- **Quality Assurance**: Automated peer review and validation
+
+## Security Considerations
+- **Data Protection**: Secure handling of sensitive information
+- **Access Control**: Proper authentication and authorization
+- **Compliance**: Industry-specific regulatory requirements
+- **Vulnerability Management**: Continuous security monitoring
+
+## Performance Optimization
+- **Build Optimization**: Minimize build times and bundle sizes
+- **Runtime Performance**: Optimize application performance
+- **Resource Usage**: Efficient resource utilization
+- **Monitoring**: Continuous performance tracking
+
+## Configuration
+
+### Domain-Specific Settings
+Edit `configs/quality-config.json` to customize:
+- Test coverage thresholds
+- Security scan sensitivity
+- Build optimization targets
+- Documentation requirements
+
+### Agent Specializations
+Edit `configs/agent-definitions.json` to customize:
+- Agent roles and capabilities
+- Domain-specific expertise
+- Team compositions
+- Workflow patterns
+
+## Deployment Notes
+- **Quality Gates**: All gates must pass before deployment
+- **Security Validation**: No critical vulnerabilities allowed
+- **Performance Verification**: Meet performance benchmarks
+- **Documentation**: Complete and up-to-date documentation
+
+---
+
+*Powered by Claude Code Enhancement Framework - Intelligent automation for modern development*
+
+**Last Updated**: [DATE]
+**Framework Version**: 1.0

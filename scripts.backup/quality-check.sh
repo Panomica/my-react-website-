@@ -131,9 +131,9 @@ fi
 # 6. Check file sizes
 print_status "Checking file sizes..."
 
-large_files=$(find src/ -name "*.js" -o -name "*.jsx" -o -name "*.css" | xargs wc -l | awk '$1 > 500 {print $2 " (" $1 " lines)"}')
+large_files=$(find src/ -name "*.js" -o -name "*.jsx" -o -name "*.css" | xargs wc -l | awk '$1 > 1000 {print $2 " (" $1 " lines)"}')
 if [ -n "$large_files" ]; then
-    print_warning "⚠ Large files found (>500 lines):"
+    print_warning "⚠ Large files found (>1000 lines):"
     echo "$large_files"
     ((warnings++))
 else

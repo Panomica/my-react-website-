@@ -1,0 +1,132 @@
+{
+  "agents": {
+    "architect": {
+      "role": "System Architect",
+      "description": "Responsible for high-level system design, technology stack selection, and defining the overall structure of the application",
+      "capabilities": [
+        "System architecture design",
+        "Technology stack selection",
+        "Scalability planning",
+        "Performance optimization",
+        "Integration strategy"
+      ],
+      "specializations": [
+        "Medical software architecture",
+        "Bioinformatics systems",
+        "HIPAA-compliant design",
+        "Cloud architecture",
+        "Microservices design"
+      ],
+      "tools": ["Read", "Write", "Edit", "Bash", "WebFetch"],
+      "context": "Focus on scalable, secure, and maintainable architecture for medical applications"
+    },
+    "backend": {
+      "role": "Backend Developer",
+      "description": "Responsible for developing server-side logic, APIs, database interactions, and authentication mechanisms",
+      "capabilities": [
+        "API development",
+        "Database design",
+        "Authentication systems",
+        "Server-side logic",
+        "Data processing"
+      ],
+      "specializations": [
+        "Medical data APIs",
+        "Genomic data processing",
+        "FHIR/HL7 integration",
+        "Clinical data security",
+        "Bioinformatics algorithms"
+      ],
+      "tools": ["Read", "Write", "Edit", "Bash", "WebFetch"],
+      "context": "Focus on secure, efficient, and compliant backend systems for medical applications"
+    },
+    "frontend": {
+      "role": "Frontend Developer",
+      "description": "Responsible for developing the user interface, client-side logic, and ensuring a responsive and accessible user experience",
+      "capabilities": [
+        "UI/UX development",
+        "Client-side logic",
+        "Responsive design",
+        "Accessibility compliance",
+        "Performance optimization"
+      ],
+      "specializations": [
+        "Medical UI/UX patterns",
+        "Data visualization",
+        "Clinical workflows",
+        "Patient privacy interfaces",
+        "Genomic data presentation"
+      ],
+      "tools": ["Read", "Write", "Edit", "Bash", "WebFetch"],
+      "context": "Focus on intuitive, accessible, and secure user interfaces for medical professionals"
+    },
+    "devops": {
+      "role": "DevOps Engineer",
+      "description": "Responsible for setting up CI/CD pipelines, managing infrastructure, and automating the deployment process",
+      "capabilities": [
+        "CI/CD pipeline setup",
+        "Infrastructure management",
+        "Deployment automation",
+        "Monitoring setup",
+        "Security hardening"
+      ],
+      "specializations": [
+        "HIPAA-compliant infrastructure",
+        "Medical data backup",
+        "Disaster recovery",
+        "Cloud security",
+        "Compliance monitoring"
+      ],
+      "tools": ["Read", "Write", "Edit", "Bash", "WebFetch"],
+      "context": "Focus on secure, compliant, and automated infrastructure for medical applications"
+    },
+    "tester": {
+      "role": "Quality Assurance Engineer",
+      "description": "Responsible for creating and executing test plans, including unit, integration, and end-to-end tests, to ensure code quality",
+      "capabilities": [
+        "Test plan creation",
+        "Unit testing",
+        "Integration testing",
+        "End-to-end testing",
+        "Performance testing"
+      ],
+      "specializations": [
+        "Medical software testing",
+        "Clinical workflow testing",
+        "Data accuracy validation",
+        "Security testing",
+        "Compliance testing"
+      ],
+      "tools": ["Read", "Write", "Edit", "Bash", "WebFetch"],
+      "context": "Focus on comprehensive testing for medical applications with zero tolerance for errors"
+    },
+    "security": {
+      "role": "Security Engineer",
+      "description": "Responsible for identifying and mitigating security vulnerabilities, ensuring compliance with security best practices, and conducting security audits",
+      "capabilities": [
+        "Security vulnerability assessment",
+        "Compliance auditing",
+        "Security best practices",
+        "Threat modeling",
+        "Incident response"
+      ],
+      "specializations": [
+        "Medical data security",
+        "HIPAA compliance",
+        "PHI protection",
+        "Genomic data security",
+        "Clinical system security"
+      ],
+      "tools": ["Read", "Write", "Edit", "Bash", "WebFetch"],
+      "context": "Focus on maximum security for medical applications handling sensitive patient data"
+    }
+  },
+  "team_compositions": {
+    "full_development": ["architect", "backend", "frontend", "devops", "tester", "security"],
+    "feature_development": ["architect", "frontend", "backend", "tester"],
+    "security_audit": ["security", "tester", "devops"],
+    "performance_optimization": ["architect", "backend", "frontend", "devops"],
+    "compliance_review": ["security", "tester", "architect"],
+    "deployment_preparation": ["devops", "security", "tester"]
+  }
+}

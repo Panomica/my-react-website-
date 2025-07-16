@@ -1,0 +1,28 @@
+{
+  "session_id": "20250714_224629",
+  "task": "Initialize agent definitions",
+  "team_type": "full_development",
+  "timestamp": "2025-07-14T22:46:29Z",
+  "status": "active",
+  "agents": [
+    {
+      "agent_id": "architect",
+      "role": "System Architect",
+      "description": "Responsible for high-level system design, technology stack selection, and defining the overall structure of the application",
+      "status": "assigned",
+      "specializations": [
+  "Medical software architecture",
+  "Bioinformatics systems",
+  "HIPAA-compliant design",
+  "Cloud architecture",
+  "Microservices design"
+],
+      "tools": [
+  "Read",
+  "Write",
+  "Edit",
+  "Bash",
+  "WebFetch"
+],
+      "context": "Focus on scalable, secure, and maintainable architecture for medical applications"
+    }

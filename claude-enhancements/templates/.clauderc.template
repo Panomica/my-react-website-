@@ -1,0 +1,49 @@
+{
+  "project_type": "PROJECT_TYPE",
+  "domain": "DOMAIN",
+  "automation_level": "full",
+  "features": {
+    "security_scanning": true,
+    "quality_gates": true,
+    "ai_analysis": true,
+    "monitoring": true,
+    "predictive_automation": true,
+    "multi_agent": true
+  },
+  "security": {
+    "scan_level": "enhanced",
+    "compliance_standards": ["COMPLIANCE_STANDARDS"],
+    "vulnerability_tolerance": "none"
+  },
+  "quality": {
+    "test_coverage_threshold": 80,
+    "build_size_limit": "2MB",
+    "performance_requirements": true
+  },
+  "ai": {
+    "domain_expertise": true,
+    "code_optimization": true,
+    "security_analysis": true,
+    "performance_analysis": true
+  },
+  "monitoring": {
+    "real_time": true,
+    "alerts": true,
+    "performance_tracking": true,
+    "resource_monitoring": true
+  },
+  "prediction": {
+    "build_time": true,
+    "test_failure": true,
+    "deployment_success": true,
+    "optimization_suggestions": true
+  },
+  "agents": {
+    "architect": true,
+    "frontend": true,
+    "backend": true,
+    "devops": true,
+    "tester": true,
+    "security": true
+  }
+}

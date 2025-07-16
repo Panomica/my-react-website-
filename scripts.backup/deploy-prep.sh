@@ -1,38 +1,18 @@
 #!/bin/bash
 # Deploy Preparation Script
-# Prepares the application for deployment
+# Prepares the application for deployment with safety checks
 
 set -e
 
+# Load safety utilities
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+source "$SCRIPT_DIR/safety-utils.sh"
+
 echo "🚀 Preparing GenomeMed for Deployment..."
 
-# Colors for output
-RED='\033[0;31m'
-GREEN='\033[0;32m'
-YELLOW='\033[1;33m'
-BLUE='\033[0;34m'
-NC='\033[0m' # No Color
-
-# Function to print colored output
-print_status() {
-    echo -e "${BLUE}[INFO]${NC} $1"
-}
-
-print_success() {
-    echo -e "${GREEN}[SUCCESS]${NC} $1"
-}
-
-print_warning() {
-    echo -e "${YELLOW}[WARNING]${NC} $1"
-}
-
-print_error() {
-    echo -e "${RED}[ERROR]${NC} $1"
-}
-
-# Check if we're in the right directory
-if [ ! -f "package.json" ]; then
-    print_error "package.json not found. Please run this script from the project root."
+# Validate we're in the correct project directory
+if ! validate_working_directory; then
+    print_error "Script must be run from GenomeMed project root"
     exit 1
 fi
 
@@ -52,7 +32,7 @@ print_success "Dependencies updated"
 
 # 3. Clean previous builds
 print_status "Cleaning previous builds..."
-rm -rf build/
+safe_remove_directory "build" "deployment_build" true
 print_success "Previous builds cleaned"
 
 # 4. Create production build

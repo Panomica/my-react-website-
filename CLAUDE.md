@@ -3,6 +3,8 @@
 ## Project Overview
 This is a React website for GenomeMed Precision Institute, a cutting-edge bioinformatics precision medicine practice. The site showcases comprehensive genomic services, research capabilities, and patient resources.
 
+**This project is powered by the Claude Code Enhancement Framework**, providing advanced AI-driven development automation, security scanning, quality gates, and multi-agent orchestration capabilities.
+
 ## Project Structure
 ```
 my-react-website/
@@ -13,7 +15,13 @@ my-react-website/
 │   └── ...
 ├── public/
 ├── package.json
-├── scripts/            # Development automation scripts
+├── scripts/            # Symlink to claude-enhancements/scripts/
+├── claude-enhancements/    # Claude Code Enhancement Framework
+│   ├── scripts/            # Primary automation scripts
+│   ├── configs/            # Configuration files
+│   ├── templates/          # Project templates
+│   ├── docs/              # Documentation
+│   └── install.sh         # Framework installation
 ├── .git/hooks/         # Git hooks for automation
 └── CLAUDE.md          # This file
 ```
@@ -32,6 +40,47 @@ my-react-website/
 - **Code quality check**: `./scripts/quality-check.sh`
 - **Deploy preparation**: `./scripts/deploy-prep.sh`
 - **Quick restart**: `./scripts/quick-restart.sh`
+
+### Claude Enhancement Framework Commands
+- **Install framework**: `npm run enhancement:install`
+- **Test framework**: `npm run enhancement:test`
+- **Full automation suite**: `npm run automation:full`
+- **Security scanning**: `npm run security:scan`
+- **AI code analysis**: `npm run ai:analyze`
+- **Predictive automation**: `npm run predict:full`
+- **Multi-agent teams**: `npm run team:spawn`
+- **Full-stack generation**: `npm run generate:fullstack`
+
+### Quality Gates Framework
+- **Run full quality gates**: `npm run quality:gates`
+- **Run essential quality gates**: `npm run quality:gates:essential`
+- **Check quality status**: `npm run quality:gates:status`
+- **View quality report**: `npm run quality:gates:report`
+
+## Claude Code Enhancement Framework
+
+This project utilizes the **Claude Code Enhancement Framework** located in the `claude-enhancements/` directory. The framework provides:
+
+### 🧠 AI-Powered Intelligence
+- **Multi-Agent Orchestration** - Specialized AI agents for architecture, frontend, backend, DevOps, testing, and security
+- **Intelligent Code Analysis** - Domain-specific code review and optimization
+- **Predictive Automation** - ML-based build time, test failure, and deployment predictions
+
+### 🛡️ Enterprise-Grade Security
+- **Advanced Security Scanner** - Real-time vulnerability detection with medical compliance
+- **Dependency Monitoring** - Continuous vulnerability scanning and reporting
+- **HIPAA Compliance** - Built-in medical data handling and encryption utilities
+
+### 📊 Quality Gates Framework
+- **Test Coverage Enforcement** - Minimum 80% coverage requirement
+- **Security Gate Controls** - No critical/high vulnerabilities allowed
+- **Build Quality Assurance** - Bundle size limits and optimization checks
+
+### 🔧 Framework Integration
+- **Primary Scripts**: All scripts in `./scripts/` are symlinked to `claude-enhancements/scripts/`
+- **Configuration**: Framework configs in `claude-enhancements/configs/`
+- **Templates**: Project templates in `claude-enhancements/templates/`
+- **Documentation**: Comprehensive docs in `claude-enhancements/docs/`
 
 ## Architecture Notes
 
@@ -63,7 +112,8 @@ my-react-website/
 2. Make changes to `src/App.js` and `src/App.css`
 3. Test changes with `npm start`
 4. Run quality checks with `./scripts/quality-check.sh`
-5. Commit changes (git hooks will run automatically)
+5. **Run quality gates**: `npm run quality:gates:essential` (for quick check) or `npm run quality:gates` (for full check)
+6. Commit changes (git hooks will run automatically)
 
 ### Code Quality Standards
 - **Professional medical content** - accurate terminology
@@ -111,6 +161,16 @@ my-react-website/
 - **Performance issues**: Check for infinite loops or heavy computations
 
 ## Automation Features
+
+### Quality Gates Framework
+- **Test Coverage**: Minimum 80% coverage requirement
+- **Security Scanning**: No critical/high vulnerabilities allowed
+- **Build Quality**: Successful build with bundle size limits
+- **Code Quality**: Linting and anti-pattern detection
+- **Dependency Health**: No vulnerable dependencies
+- **Documentation**: Required docs must be present
+- **Git Health**: Repository hygiene checks
+- **Performance**: Build size and optimization metrics
 
 ### Git Hooks
 - **Pre-commit**: Run linting and format checks

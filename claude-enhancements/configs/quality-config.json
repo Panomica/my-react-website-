@@ -1,0 +1,79 @@
+{
+  "quality_gates": {
+    "test_coverage": {
+      "enabled": true,
+      "threshold": 80,
+      "strict_mode": false,
+      "coverage_types": ["line", "branch", "function", "statement"]
+    },
+    "security_scan": {
+      "enabled": true,
+      "tolerance": "none",
+      "scan_types": ["dependency", "secret", "injection", "csp", "medical"],
+      "compliance_standards": ["OWASP", "HIPAA", "SOC2"]
+    },
+    "build_quality": {
+      "enabled": true,
+      "bundle_size_limit": "2MB",
+      "optimization_required": true,
+      "performance_benchmarks": true
+    },
+    "code_quality": {
+      "enabled": true,
+      "linting_required": true,
+      "anti_patterns": true,
+      "documentation_required": true
+    },
+    "dependency_health": {
+      "enabled": true,
+      "vulnerability_tolerance": "medium",
+      "license_compliance": true,
+      "update_frequency": "weekly"
+    },
+    "documentation": {
+      "enabled": true,
+      "required_files": ["README.md", "CLAUDE.md"],
+      "content_validation": true,
+      "completeness_check": true
+    },
+    "git_health": {
+      "enabled": true,
+      "commit_standards": true,
+      "branch_protection": true,
+      "gitignore_validation": true
+    },
+    "performance": {
+      "enabled": true,
+      "build_size_tracking": true,
+      "runtime_performance": true,
+      "memory_usage": true
+    }
+  },
+  "reporting": {
+    "format": "markdown",
+    "include_trends": true,
+    "generate_charts": false,
+    "email_reports": false
+  },
+  "thresholds": {
+    "critical_failure_limit": 0,
+    "high_issue_limit": 0,
+    "medium_issue_limit": 5,
+    "low_issue_limit": 10
+  },
+  "domain_specific": {
+    "medical": {
+      "hipaa_compliance": true,
+      "phi_detection": true,
+      "medical_terminology": true
+    },
+    "financial": {
+      "pci_compliance": false,
+      "financial_data_protection": false
+    },
+    "ecommerce": {
+      "payment_security": false,
+      "customer_data_protection": false
+    }
+  }
+}

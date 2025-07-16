@@ -1,0 +1,247 @@
+{
+  "version": "1.0.0",
+  "project_name": "GenomeMed Precision Institute",
+  "project_identifier": "my-react-website",
+  "safety_settings": {
+    "interactive_mode": false,
+    "backup_enabled": true,
+    "max_backup_count": 5,
+    "confirmation_required": true,
+    "dry_run_mode": false
+  },
+  "allowed_operations": {
+    "safe_directories": [
+      "node_modules",
+      "build",
+      "dist",
+      ".cache",
+      ".tmp",
+      "coverage",
+      ".nyc_output",
+      "logs",
+      "*.log"
+    ],
+    "safe_files": [
+      "package-lock.json",
+      "yarn.lock",
+      "*.log",
+      "*.tmp",
+      "*.cache"
+    ],
+    "safe_processes": [
+      "react-scripts start",
+      "npm start",
+      "yarn start",
+      "webpack-dev-server",
+      "vite",
+      "next dev"
+    ],
+    "safe_ports": [
+      3000,
+      3001,
+      3002,
+      3003,
+      3004,
+      3005,
+      4000,
+      4001,
+      4002,
+      4003,
+      4004,
+      4005,
+      5000,
+      5001,
+      5002,
+      5003,
+      5004,
+      5005,
+      8000,
+      8001,
+      8002,
+      8003,
+      8004,
+      8005,
+      8080,
+      8081,
+      8082,
+      8083,
+      8084,
+      8085,
+      9000,
+      9001,
+      9002,
+      9003,
+      9004,
+      9005
+    ]
+  },
+  "forbidden_operations": {
+    "system_directories": [
+      "/",
+      "/usr",
+      "/usr/local",
+      "/var",
+      "/etc",
+      "/home",
+      "/root",
+      "/bin",
+      "/sbin",
+      "/lib",
+      "/lib64",
+      "/opt",
+      "/boot",
+      "/dev",
+      "/proc",
+      "/sys",
+      "/tmp",
+      "/mnt",
+      "/media",
+      "/run",
+      "/srv"
+    ],
+    "critical_files": [
+      "package.json",
+      "src/",
+      "public/",
+      "README.md",
+      "CLAUDE.md",
+      ".git/",
+      ".gitignore",
+      ".env",
+      "scripts/",
+      "*.sh"
+    ],
+    "system_processes": [
+      "init",
+      "systemd",
+      "kernel",
+      "kthreadd",
+      "bash",
+      "sh",
+      "zsh",
+      "ssh",
+      "sshd",
+      "sudo",
+      "su",
+      "cron",
+      "systemctl",
+      "service"
+    ],
+    "system_ports": [
+      22,
+      23,
+      25,
+      53,
+      80,
+      110,
+      143,
+      443,
+      993,
+      995
+    ],
+    "parent_directory_access": [
+      "..",
+      "../",
+      "../../",
+      "../../../"
+    ]
+  },
+  "backup_settings": {
+    "backup_directory": ".backups",
+    "backup_format": "{operation}_{timestamp}",
+    "compress_backups": false,
+    "backup_retention_days": 7,
+    "max_backup_size_mb": 500
+  },
+  "validation_rules": {
+    "require_package_json": true,
+    "require_src_directory": true,
+    "require_project_identifier": true,
+    "max_file_size_mb": 100,
+    "max_directory_size_mb": 1000,
+    "allowed_file_extensions": [
+      ".js",
+      ".jsx",
+      ".ts",
+      ".tsx",
+      ".css",
+      ".scss",
+      ".sass",
+      ".less",
+      ".json",
+      ".md",
+      ".html",
+      ".htm",
+      ".txt",
+      ".log",
+      ".env",
+      ".gitignore",
+      ".sh",
+      ".yml",
+      ".yaml",
+      ".xml",
+      ".svg",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".webp",
+      ".ico",
+      ".woff",
+      ".woff2",
+      ".ttf",
+      ".eot"
+    ]
+  },
+  "security_settings": {
+    "log_all_operations": true,
+    "log_file": "logs/safety.log",
+    "audit_trail": true,
+    "require_confirmation_for_large_operations": true,
+    "large_operation_threshold_mb": 50,
+    "emergency_stop_enabled": true,
+    "rate_limiting": {
+      "enabled": true,
+      "max_operations_per_minute": 10,
+      "cooldown_period_seconds": 5
+    }
+  },
+  "recovery_settings": {
+    "auto_recovery_enabled": true,
+    "recovery_timeout_seconds": 30,
+    "max_recovery_attempts": 3,
+    "recovery_strategies": [
+      "restore_from_backup",
+      "reinstall_dependencies",
+      "reset_to_git_head",
+      "emergency_rollback"
+    ]
+  },
+  "notification_settings": {
+    "log_level": "info",
+    "verbose_output": true,
+    "color_output": true,
+    "sound_alerts": false,
+    "desktop_notifications": false
+  },
+  "environment_settings": {
+    "development": {
+      "interactive_mode": true,
+      "confirmation_required": true,
+      "backup_enabled": true,
+      "dry_run_mode": false
+    },
+    "production": {
+      "interactive_mode": false,
+      "confirmation_required": false,
+      "backup_enabled": true,
+      "dry_run_mode": false
+    },
+    "testing": {
+      "interactive_mode": false,
+      "confirmation_required": false,
+      "backup_enabled": false,
+      "dry_run_mode": true
+    }
+  }
+}

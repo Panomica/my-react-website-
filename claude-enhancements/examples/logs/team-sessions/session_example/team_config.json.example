@@ -1,0 +1,34 @@
+{
+  "session_id": "session_example",
+  "timestamp": "2025-01-15T14:10:00Z",
+  "project_name": "GenomeMed Precision Institute",
+  "team_composition": {
+    "architect": {
+      "role": "System architecture and design",
+      "specializations": ["microservices", "cloud_native", "security"]
+    },
+    "frontend": {
+      "role": "React UI/UX development",
+      "specializations": ["react", "accessibility", "responsive_design"]
+    },
+    "backend": {
+      "role": "Node.js API development",
+      "specializations": ["nodejs", "databases", "api_security"]
+    },
+    "security": {
+      "role": "Security and compliance",
+      "specializations": ["hipaa", "owasp", "vulnerability_assessment"]
+    },
+    "tester": {
+      "role": "Testing and quality assurance",
+      "specializations": ["automation", "unit_testing", "integration_testing"]
+    }
+  },
+  "task_description": "Build secure patient portal with HIPAA compliance",
+  "completion_status": "completed",
+  "artifacts_generated": [
+    "patient-portal-frontend",
+    "secure-api-backend",
+    "hipaa-compliance-docs"
+  ]
+}
